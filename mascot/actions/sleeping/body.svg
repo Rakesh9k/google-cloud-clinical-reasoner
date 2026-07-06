@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Enso mascot sleeping body</title>
+  <desc id="desc">sleeping owl mascot curled up with zzz marks body layer.</desc>
+  <defs>
+    <radialGradient id="bodyFill" cx="46%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#3f4349"/>
+      <stop offset="0.58" stop-color="#2f3338"/>
+      <stop offset="1" stop-color="#24282d"/>
+    </radialGradient>
+    <radialGradient id="bellyFill" cx="50%" cy="43%" r="70%">
+      <stop offset="0" stop-color="#fff8e7"/>
+      <stop offset="0.72" stop-color="#fbefd2"/>
+      <stop offset="1" stop-color="#f3ddb5"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#bodyFill)" d="M354 428c45-45 121-65 198-43 87 25 137 93 127 174-11 88-87 145-182 134-103-12-180-82-169-172 4-36 12-66 26-93z"/>
+  <ellipse cx="505" cy="558" rx="134" ry="96" fill="url(#bellyFill)"/>
+  <g fill="none" stroke="#dec79e" stroke-linecap="round" stroke-width="4" opacity=".72">
+    <path d="M395 510c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M506 489c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M603 511c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M368 562c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M465 560c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M561 560c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M655 562c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M395 614c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M506 620c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M603 614c2 14 11 22 24 22s22-8 24-22"/>
+  </g>
+</svg>

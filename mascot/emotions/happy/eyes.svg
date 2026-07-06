@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Enso mascot happy eyes</title>
+  <desc id="desc">happy owl mascot with smiling closed eyes eyes layer.</desc>
+  <defs>
+    <radialGradient id="eyeFill" cx="45%" cy="34%" r="68%">
+      <stop offset="0" stop-color="#fff9eb"/>
+      <stop offset="0.8" stop-color="#fbefd1"/>
+      <stop offset="1" stop-color="#f0dbb6"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="406" cy="310" rx="94" ry="105" fill="url(#eyeFill)"/>
+  <ellipse cx="618" cy="310" rx="94" ry="105" fill="url(#eyeFill)"/>
+</svg>

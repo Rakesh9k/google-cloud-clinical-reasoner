@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Enso mascot reading beak</title>
+  <desc id="desc">owl mascot reading a book beak layer.</desc>
+  <defs>
+    <linearGradient id="beakTop" x1="466" x2="556" y1="322" y2="421" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc271"/>
+      <stop offset="1" stop-color="#f28c34"/>
+    </linearGradient>
+    <linearGradient id="beakBottom" x1="482" x2="542" y1="369" y2="421" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6b341e"/>
+      <stop offset="1" stop-color="#e77d2a"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#beakTop)" d="M512 324c14 0 43 37 37 56-6 19-25 38-37 38s-31-19-37-38c-6-19 23-56 37-56z"/>
+  
+  <path fill="url(#beakBottom)" d="M480 369c19 21 32 29 32 29s13-8 32-29c-5 30-19 50-32 50s-27-20-32-50z"/>
+  <path fill="none" stroke="#6f3a20" stroke-linecap="round" stroke-width="6" d="M482 369c18 19 30 27 30 27s12-8 30-27"/>
+</svg>

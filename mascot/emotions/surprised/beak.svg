@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Enso mascot surprised beak</title>
+  <desc id="desc">surprised owl mascot with wide eyes and open beak beak layer.</desc>
+  <defs>
+    <linearGradient id="beakTop" x1="466" x2="556" y1="322" y2="421" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc271"/>
+      <stop offset="1" stop-color="#f28c34"/>
+    </linearGradient>
+    <linearGradient id="beakBottom" x1="482" x2="542" y1="369" y2="421" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6b341e"/>
+      <stop offset="1" stop-color="#e77d2a"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#beakTop)" d="M512 324c14 0 43 37 37 56-6 19-25 38-37 38s-31-19-37-38c-6-19 23-56 37-56z"/>
+  <ellipse cx="512" cy="390" rx="24" ry="30" fill="#5e2c1d"/>
+  <path fill="url(#beakBottom)" d="M480 367c19 22 32 31 32 31s13-9 32-31c-5 32-19 55-32 55s-27-23-32-55z"/>
+  <path fill="none" stroke="#6f3a20" stroke-linecap="round" stroke-width="6" d="M482 369c18 19 30 27 30 27s12-8 30-27"/>
+</svg>
