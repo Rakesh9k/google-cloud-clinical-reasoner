@@ -1,0 +1,33 @@
+{
+  "name": "Root Network 02",
+  "stage": 7,
+  "category": "Root",
+  "growthLevel": 0.7,
+  "primaryRoots": 7,
+  "branchDensity": "very high",
+  "animationReady": true,
+  "theme": "Enso Growth Journey",
+  "viewBox": "0 0 512 512",
+  "files": {
+    "svg": "root.svg",
+    "optimizedSvg": "root.optimized.svg",
+    "seed": "seed.svg",
+    "preview": "preview.png"
+  },
+  "layers": [
+    "seed",
+    "root",
+    "main_root",
+    "secondary_roots",
+    "tertiary_roots"
+  ],
+  "colorVariables": [
+    "--seed-main",
+    "--seed-shadow",
+    "--seed-highlight",
+    "--seed-outline",
+    "--root-main",
+    "--root-shadow",
+    "--root-outline"
+  ]
+}
