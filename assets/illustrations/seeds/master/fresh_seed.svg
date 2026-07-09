@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Master fresh Enso seed component</title>
+  <desc id="desc">Reusable closed seed component for the seed growth illustration system.</desc>
+
+<style>
+  :root {
+    --seed-main: #B86517;
+    --seed-shadow: #7A3A0C;
+    --seed-highlight: #F2A24A;
+    --seed-outline: #572908;
+    --seed-inner: #EBC77F;
+    --seed-inner-shadow: #C79446;
+    --sprout-main: #A8D934;
+    --sprout-shadow: #69A817;
+    --sprout-highlight: #E8F8A3;
+    --sprout-outline: #477E10;
+    --root-main: #F8D88A;
+    --root-shadow: #D89A43;
+    --root-outline: #A86922;
+    --crack-main: #F7D98D;
+    --crack-outline: #4C2208;
+  }
+</style>
+
+<g id="seed">
+  <path id="seed_body" fill="var(--seed-main)" d="M256 76C199 128 176 190 188 249c10 52 39 91 68 91s58-39 68-91c12-59-11-121-68-173z"/>
+  <path id="seed_shadow" fill="var(--seed-shadow)" d="M263 87c43 54 59 107 48 158-9 42-30 76-55 89 31 0 58-38 68-85 11-58-9-115-61-162z" opacity="0.62"/>
+  <path id="seed_highlight" fill="var(--seed-highlight)" d="M220 117c-22 42-28 86-18 124 3 13 8 25 15 35-5-58 11-116 45-182-17 3-31 11-42 23z" opacity="0.76"/>
+  <g id="seed_grooves" fill="none" stroke="var(--seed-outline)" stroke-linecap="round" stroke-width="3" opacity="0.38">
+    <path id="seed_groove_center" d="M256 84c-14 72-13 154 0 247"/>
+    <path id="seed_groove_left_01" d="M235 101c-27 70-29 145-10 216"/>
+    <path id="seed_groove_left_02" d="M215 132c-20 56-19 111 0 164"/>
+    <path id="seed_groove_right_01" d="M277 101c27 70 29 145 10 216"/>
+    <path id="seed_groove_right_02" d="M297 132c20 56 19 111 0 164"/>
+  </g>
+  <path id="seed_outline" fill="none" stroke="var(--seed-outline)" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="M256 76C199 128 176 190 188 249c10 52 39 91 68 91s58-39 68-91c12-59-11-121-68-173z"/>
+</g>
+
+<g id="sprout" opacity="0" aria-hidden="true">
+  <path id="sprout_stem" fill="none" d="M0 0h1v1H0z"/>
+  <path id="sprout_leaf" fill="none" d="M0 0h1v1H0z"/>
+</g>
+<g id="root" opacity="0" aria-hidden="true">
+  <path id="main_root" fill="none" d="M0 0h1v1H0z"/>
+  <path id="secondary_roots" fill="none" d="M0 0h1v1H0z"/>
+</g>
+</svg>
