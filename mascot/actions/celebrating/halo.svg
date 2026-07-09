@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Enso mascot celebrating halo</title>
+  <desc id="desc">owl mascot celebrating with raised wings and sparkles halo layer.</desc>
+  <g fill="#ffd46b" opacity=".92">
+    <path d="M372 188l10 26 26 10-26 10-10 26-10-26-26-10 26-10z"/>
+    <path d="M653 203l8 20 20 8-20 8-8 20-8-20-20-8 20-8z"/>
+    <path d="M715 315l7 18 18 7-18 7-7 18-7-18-18-7 18-7z"/>
+    <path d="M310 324l7 18 18 7-18 7-7 18-7-18-18-7 18-7z"/>
+  </g>
+  <circle cx="512" cy="576" r="170" fill="none" stroke="#ffc447" stroke-width="4" stroke-dasharray="9 18" opacity=".48"/>
+</svg>

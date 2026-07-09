@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Master open Enso seed shell component</title>
+  <desc id="desc">Reusable open seed shell component for mature seed stages.</desc>
+
+<style>
+  :root {
+    --seed-main: #B86517;
+    --seed-shadow: #7A3A0C;
+    --seed-highlight: #F2A24A;
+    --seed-outline: #572908;
+    --seed-inner: #EBC77F;
+    --seed-inner-shadow: #C79446;
+    --sprout-main: #A8D934;
+    --sprout-shadow: #69A817;
+    --sprout-highlight: #E8F8A3;
+    --sprout-outline: #477E10;
+    --root-main: #F8D88A;
+    --root-shadow: #D89A43;
+    --root-outline: #A86922;
+    --crack-main: #F7D98D;
+    --crack-outline: #4C2208;
+  }
+</style>
+
+<g id="seed">
+  <g id="left_shell" transform="rotate(-17 256 250)">
+    <path id="left_shell_body" fill="var(--seed-main)" d="M227 91c-51 48-74 101-66 153 7 44 35 75 77 85-7-75-11-151-11-238z"/>
+    <path id="left_shell_inner" fill="var(--seed-inner)" d="M240 112c-35 41-51 86-46 128 3 28 15 51 36 68-2-57 2-124 10-196z"/>
+    <path id="left_shell_shadow" fill="var(--seed-shadow)" d="M203 121c-26 42-36 83-29 119 5 27 19 50 42 67-24-60-27-123-13-186z" opacity="0.35"/>
+    <path id="left_shell_outline" fill="none" stroke="var(--seed-outline)" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="M227 91c-51 48-74 101-66 153 7 44 35 75 77 85-7-75-11-151-11-238z"/>
+  </g>
+  <g id="right_shell" transform="rotate(17 256 250)">
+    <path id="right_shell_body" fill="var(--seed-main)" d="M285 91c51 48 74 101 66 153-7 44-35 75-77 85 7-75 11-151 11-238z"/>
+    <path id="right_shell_inner" fill="var(--seed-inner)" d="M272 112c35 41 51 86 46 128-3 28-15 51-36 68 2-57-2-124-10-196z"/>
+    <path id="right_shell_shadow" fill="var(--seed-shadow)" d="M309 121c26 42 36 83 29 119-5 27-19 50-42 67 24-60 27-123 13-186z" opacity="0.35"/>
+    <path id="right_shell_outline" fill="none" stroke="var(--seed-outline)" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="M285 91c51 48 74 101 66 153-7 44-35 75-77 85 7-75 11-151 11-238z"/>
+  </g>
+</g>
+
+<g id="sprout" opacity="0" aria-hidden="true">
+  <path id="sprout_stem" fill="none" d="M0 0h1v1H0z"/>
+  <path id="sprout_leaf" fill="none" d="M0 0h1v1H0z"/>
+</g>
+<g id="root" opacity="0" aria-hidden="true">
+  <path id="main_root" fill="none" d="M0 0h1v1H0z"/>
+  <path id="secondary_roots" fill="none" d="M0 0h1v1H0z"/>
+</g>
+</svg>

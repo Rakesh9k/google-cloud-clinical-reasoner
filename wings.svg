@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">BrainWise mascot wings</title>
+  <desc id="desc">Left and right folded wings for the owl mascot.</desc>
+  <defs>
+    <radialGradient id="wingFill" cx="44%" cy="23%" r="82%">
+      <stop offset="0" stop-color="#45494f"/>
+      <stop offset="0.66" stop-color="#30343a"/>
+      <stop offset="1" stop-color="#25292e"/>
+    </radialGradient>
+  </defs>
+  <g fill="url(#wingFill)" stroke="#20242a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M291 434c-34 37-48 87-43 137 5 54 28 96 71 118 27 14 66 19 78-5 14-27-22-44-51-62 40 19 75 17 82-8 7-24-23-39-57-58 35 14 66 12 72-13 5-23-29-43-74-65-32-16-53-31-78-44z"/>
+    <path d="M733 434c34 37 48 87 43 137-5 54-28 96-71 118-27 14-66 19-78-5-14-27 22-44 51-62-40 19-75 17-82-8-7-24 23-39 57-58-35 14-66 12-72-13-5-23 29-43 74-65 32-16 53-31 78-44z"/>
+  </g>
+  <g fill="none" stroke="#20242a" stroke-linecap="round" stroke-width="5" opacity=".86">
+    <path d="M277 466c-2 16-11 25-24 27"/>
+    <path d="M294 478c-4 19-16 31-35 34"/>
+    <path d="M316 494c-7 26-24 40-50 43"/>
+    <path d="M342 513c-9 31-31 48-64 50"/>
+    <path d="M367 541c-14 33-40 50-78 49"/>
+    <path d="M326 661c22-9 37-25 45-48"/>
+    <path d="M749 466c2 16 11 25 24 27"/>
+    <path d="M730 478c4 19 16 31 35 34"/>
+    <path d="M708 494c7 26 24 40 50 43"/>
+    <path d="M682 513c9 31 31 48 64 50"/>
+    <path d="M657 541c14 33 40 50 78 49"/>
+    <path d="M698 661c-22-9-37-25-45-48"/>
+  </g>
+</svg>

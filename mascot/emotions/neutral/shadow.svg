@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Enso mascot neutral shadow</title>
+  <desc id="desc">neutral standing owl mascot shadow layer.</desc>
+  <defs>
+    <radialGradient id="shadowFill" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity=".22"/>
+      <stop offset=".72" stop-color="#000000" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="512" cy="842" rx="218" ry="38" fill="url(#shadowFill)"/>
+</svg>

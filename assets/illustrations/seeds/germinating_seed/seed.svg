@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Enso Seed 03 - Germinating Seed illustration</title>
+  <desc id="desc">Stage 3 seed growth illustration with clean editable shell, sprout, and root layers.</desc>
+
+<style>
+  :root {
+    --seed-main: #B86517;
+    --seed-shadow: #7A3A0C;
+    --seed-highlight: #F2A24A;
+    --seed-outline: #572908;
+    --seed-inner: #EBC77F;
+    --seed-inner-shadow: #C79446;
+    --sprout-main: #A8D934;
+    --sprout-shadow: #69A817;
+    --sprout-highlight: #E8F8A3;
+    --sprout-outline: #477E10;
+    --root-main: #F8D88A;
+    --root-shadow: #D89A43;
+    --root-outline: #A86922;
+    --crack-main: #F7D98D;
+    --crack-outline: #4C2208;
+  }
+</style>
+
+<g id="seed">
+  <g id="left_shell">
+    <path id="left_shell_body" fill="var(--seed-main)" d="M252 84c-44 49-64 105-54 158 8 45 34 79 68 87-9-53-8-114-14-245z"/>
+    <path id="left_shell_inner" fill="var(--seed-inner)" d="M263 105c-26 45-39 96-32 143 4 26 14 47 30 62-5-64-3-132 2-205z" opacity="0.72"/>
+    <path id="left_shell_highlight" fill="var(--seed-highlight)" d="M219 124c-18 38-23 78-14 115 2 9 5 18 10 27-3-50 9-101 36-158-12 2-23 8-32 16z" opacity="0.65"/>
+    <path id="left_shell_outline" fill="none" stroke="var(--seed-outline)" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="M252 84c-44 49-64 105-54 158 8 45 34 79 68 87-9-53-8-114-14-245z"/>
+  </g>
+  <g id="right_shell">
+    <path id="right_shell_body" fill="var(--seed-main)" d="M272 87c43 50 60 104 48 155-10 43-35 75-67 84 21-63 28-132 19-239z"/>
+    <path id="right_shell_shadow" fill="var(--seed-shadow)" d="M290 107c25 40 34 87 24 130-7 31-21 56-41 72 19-63 24-128 17-202z" opacity="0.58"/>
+    <path id="right_shell_outline" fill="none" stroke="var(--seed-outline)" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="M272 87c43 50 60 104 48 155-10 43-35 75-67 84 21-63 28-132 19-239z"/>
+  </g>
+</g>
+
+<g id="sprout">
+
+<g id="sprout_stem">
+  <path id="sprout_stem_outline" fill="none" stroke="var(--sprout-outline)" stroke-linecap="round" stroke-linejoin="round" stroke-width="19" d="M263 300C264 248 277 188 282 107"/>
+  <path id="sprout_stem_fill" fill="none" stroke="var(--sprout-main)" stroke-linecap="round" stroke-linejoin="round" stroke-width="15" d="M263 300C264 248 277 188 282 107"/>
+  <path id="sprout_stem_highlight" fill="none" stroke="var(--sprout-highlight)" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.2" d="M263 300C264 248 277 188 282 107" opacity="0.72"/>
+</g>
+
+  <path id="sprout_leaf" fill="var(--sprout-main)" stroke="var(--sprout-outline)" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" d="M280 110C285 77 295 54 307 49c10 30 5 63-14 90-5 7-10 12-15 16-2-15-1-30 2-45z"/>
+  <path id="sprout_leaf_highlight" fill="var(--sprout-highlight)" d="M291 68c5 21 2 43-9 66 1-25 4-46 9-66z" opacity="0.78"/>
+</g>
+  <g id="root" fill="none">
+    <g id="main_root">
+
+<g id="main_root">
+  <path id="main_root_outline" fill="none" stroke="var(--root-outline)" stroke-linecap="round" stroke-linejoin="round" stroke-width="11" d="M258 300C257 329 252 358 241 389"/>
+  <path id="main_root_fill" fill="none" stroke="var(--root-main)" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" d="M258 300C257 329 252 358 241 389"/>
+  <path id="main_root_shadow" fill="none" stroke="var(--root-shadow)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" d="M258 300C257 329 252 358 241 389" opacity="0.36"/>
+</g>
+    </g>
+    <g id="secondary_roots">
+
+<g id="branch_left_01">
+  <path id="branch_left_01_outline" fill="none" stroke="var(--root-outline)" stroke-linecap="round" stroke-linejoin="round" stroke-width="6.6" d="M255 332C238 338 226 351 220 368"/>
+  <path id="branch_left_01_fill" fill="none" stroke="var(--root-main)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6" d="M255 332C238 338 226 351 220 368"/>
+  <path id="branch_left_01_shadow" fill="none" stroke="var(--root-shadow)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4" d="M255 332C238 338 226 351 220 368" opacity="0.36"/>
+</g>
+
+<g id="branch_right_01">
+  <path id="branch_right_01_outline" fill="none" stroke="var(--root-outline)" stroke-linecap="round" stroke-linejoin="round" stroke-width="6.4" d="M254 356C271 362 282 376 287 393"/>
+  <path id="branch_right_01_fill" fill="none" stroke="var(--root-main)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4" d="M254 356C271 362 282 376 287 393"/>
+  <path id="branch_right_01_shadow" fill="none" stroke="var(--root-shadow)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4" d="M254 356C271 362 282 376 287 393" opacity="0.36"/>
+</g>
+
+<g id="branch_left_02">
+  <path id="branch_left_02_outline" fill="none" stroke="var(--root-outline)" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.8" d="M246 382C235 390 228 401 225 414"/>
+  <path id="branch_left_02_fill" fill="none" stroke="var(--root-main)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" d="M246 382C235 390 228 401 225 414"/>
+  <path id="branch_left_02_shadow" fill="none" stroke="var(--root-shadow)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4" d="M246 382C235 390 228 401 225 414" opacity="0.36"/>
+</g>
+    </g>
+  </g>
+</svg>

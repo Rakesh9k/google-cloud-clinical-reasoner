@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Enso Root Tip illustration</title>
+  <desc id="desc">Stage 12 root growth illustration with clean editable seed and root layers.</desc>
+
+<style>
+  :root {
+    --seed-main: #B86517;
+    --seed-shadow: #7A3A0C;
+    --seed-highlight: #F2A24A;
+    --seed-outline: #572908;
+    --root-main: #F8D88A;
+    --root-shadow: #D89A43;
+    --root-outline: #A86922;
+    --root-ancient-main: #C48636;
+    --root-ancient-shadow: #7F5126;
+  }
+</style>
+
+<g id="seed" opacity="0" aria-hidden="true">
+  <path id="seed_body" fill="none" d="M0 0h1v1H0z"/>
+  <path id="seed_shadow" fill="none" d="M0 0h1v1H0z"/>
+  <path id="seed_highlight" fill="none" d="M0 0h1v1H0z"/>
+  <path id="seed_outline" fill="none" d="M0 0h1v1H0z"/>
+</g>
+  <g id="root">
+
+<g id="main_root">
+  <path id="root_tip_body" fill="var(--root-main)" stroke="var(--root-outline)" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" d="M226 54h60v292c0 32-13 61-30 82-17-21-30-50-30-82V54z"/>
+  <path id="root_tip_shadow" fill="var(--root-shadow)" d="M270 54h16v292c0 32-13 61-30 82 9-30 14-62 14-96V54z" opacity="0.42"/>
+  <path id="root_cap" fill="#E9B95E" stroke="var(--root-outline)" stroke-linejoin="round" stroke-width="3" d="M226 342c3 34 15 63 30 86 15-23 27-52 30-86-17 8-43 8-60 0z"/>
+</g>
+<g id="secondary_roots" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path id="side_hair_left_01_outline" stroke="var(--root-outline)" stroke-width="4" d="M226 103C205 113 191 126 183 143"/>
+  <path id="side_hair_left_01" stroke="var(--root-main)" stroke-width="2.4" d="M226 103C205 113 191 126 183 143"/>
+  <path id="side_hair_left_02_outline" stroke="var(--root-outline)" stroke-width="4" d="M226 159C203 169 188 185 179 207"/>
+  <path id="side_hair_left_02" stroke="var(--root-main)" stroke-width="2.4" d="M226 159C203 169 188 185 179 207"/>
+  <path id="side_hair_left_03_outline" stroke="var(--root-outline)" stroke-width="4" d="M226 223C206 235 193 252 188 273"/>
+  <path id="side_hair_left_03" stroke="var(--root-main)" stroke-width="2.4" d="M226 223C206 235 193 252 188 273"/>
+  <path id="side_hair_right_01_outline" stroke="var(--root-outline)" stroke-width="4" d="M286 103C307 113 321 126 329 143"/>
+  <path id="side_hair_right_01" stroke="var(--root-main)" stroke-width="2.4" d="M286 103C307 113 321 126 329 143"/>
+  <path id="side_hair_right_02_outline" stroke="var(--root-outline)" stroke-width="4" d="M286 159C309 169 324 185 333 207"/>
+  <path id="side_hair_right_02" stroke="var(--root-main)" stroke-width="2.4" d="M286 159C309 169 324 185 333 207"/>
+  <path id="side_hair_right_03_outline" stroke="var(--root-outline)" stroke-width="4" d="M286 223C306 235 319 252 324 273"/>
+  <path id="side_hair_right_03" stroke="var(--root-main)" stroke-width="2.4" d="M286 223C306 235 319 252 324 273"/>
+</g>
+<g id="tertiary_roots" fill="var(--root-shadow)" opacity="0.5">
+  <circle id="cell_texture_01" cx="246" cy="95" r="2"/>
+  <circle id="cell_texture_02" cx="267" cy="126" r="2"/>
+  <circle id="cell_texture_03" cx="242" cy="168" r="1.8"/>
+  <circle id="cell_texture_04" cx="272" cy="204" r="1.8"/>
+  <circle id="cell_texture_05" cx="245" cy="247" r="1.8"/>
+  <circle id="cell_texture_06" cx="269" cy="286" r="1.8"/>
+  <circle id="cell_texture_07" cx="255" cy="326" r="1.8"/>
+  <circle id="cell_texture_08" cx="246" cy="374" r="1.6"/>
+  <circle id="cell_texture_09" cx="266" cy="392" r="1.6"/>
+</g>
+  </g>
+</svg>

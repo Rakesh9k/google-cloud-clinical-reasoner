@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Enso mascot reading feet</title>
+  <desc id="desc">owl mascot reading a book feet layer.</desc>
+  <defs>
+    <linearGradient id="footFill" x1="438" x2="586" y1="724" y2="832" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc06e"/>
+      <stop offset="1" stop-color="#f18c35"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#footFill)" stroke="#f08a31" stroke-linejoin="round" stroke-width="3">
+    <path d="M474 706c26 0 37 18 29 35 16 5 24 21 17 38-7 18-27 24-47 13-13 14-34 9-38-10-4-19 7-32 23-36-18-13-11-40 16-40z"/>
+    <path d="M550 706c-26 0-37 18-29 35-16 5-24 21-17 38 7 18 27 24 47 13 13 14 34 9 38-10 4-19-7-32-23-36 18-13 11-40-16-40z"/>
+  </g>
+</svg>

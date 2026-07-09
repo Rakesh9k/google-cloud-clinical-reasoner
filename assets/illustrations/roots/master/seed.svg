@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Master Enso seed component</title>
+  <desc id="desc">Reusable Enso seed component shared by all root growth illustrations.</desc>
+
+<style>
+  :root {
+    --seed-main: #B86517;
+    --seed-shadow: #7A3A0C;
+    --seed-highlight: #F2A24A;
+    --seed-outline: #572908;
+    --root-main: #F8D88A;
+    --root-shadow: #D89A43;
+    --root-outline: #A86922;
+    --root-ancient-main: #C48636;
+    --root-ancient-shadow: #7F5126;
+  }
+</style>
+
+<g id="seed">
+  <path id="seed_body" fill="var(--seed-main)" d="M256 44C217 82 203 122 213 157c7 25 24 40 43 40s36-15 43-40c10-35-4-75-43-113z"/>
+  <path id="seed_shadow" fill="var(--seed-shadow)" d="M260 52c28 37 37 72 28 101-6 20-18 33-33 38 20 1 37-14 44-39 9-34-4-72-39-100z" opacity="0.68"/>
+  <path id="seed_highlight" fill="var(--seed-highlight)" d="M235 67c-15 24-21 50-17 75 2 11 6 20 12 27-3-30 2-67 19-111-5 2-10 5-14 9z" opacity="0.72"/>
+  <g id="seed_grooves" fill="none" stroke="var(--seed-outline)" stroke-linecap="round" stroke-width="2.4" opacity="0.42">
+    <path id="seed_groove_center" d="M256 52c-9 42-8 88 0 137"/>
+    <path id="seed_groove_left_01" d="M241 62c-14 39-15 80-4 116"/>
+    <path id="seed_groove_left_02" d="M228 82c-10 30-10 59 1 84"/>
+    <path id="seed_groove_right_01" d="M271 62c14 39 15 80 4 116"/>
+    <path id="seed_groove_right_02" d="M284 82c10 30 10 59-1 84"/>
+  </g>
+  <path id="seed_outline" fill="none" stroke="var(--seed-outline)" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" d="M256 44C217 82 203 122 213 157c7 25 24 40 43 40s36-15 43-40c10-35-4-75-43-113z"/>
+</g>
+</svg>

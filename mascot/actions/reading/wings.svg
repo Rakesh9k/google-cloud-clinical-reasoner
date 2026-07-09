@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Enso mascot reading wings</title>
+  <desc id="desc">owl mascot reading a book wings layer.</desc>
+  <defs>
+    <radialGradient id="wingFill" cx="44%" cy="23%" r="82%">
+      <stop offset="0" stop-color="#45494f"/>
+      <stop offset="0.66" stop-color="#30343a"/>
+      <stop offset="1" stop-color="#25292e"/>
+    </radialGradient>
+  </defs>
+  <g fill="url(#wingFill)" stroke="#20242a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M332 499c-40 23-62 64-52 101 10 36 47 49 89 29 20-10 39-27 57-50-24-32-55-59-94-80z"/>
+    <path d="M692 499c40 23 62 64 52 101-10 36-47 49-89 29-20-10-39-27-57-50 24-32 55-59 94-80z"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M404 566c34-16 71-13 108 9v104c-37-22-74-25-108-9z" fill="#8a5c31" stroke="#5f3c20" stroke-width="4"/>
+    <path d="M620 566c-34-16-71-13-108 9v104c37-22 74-25 108-9z" fill="#b98245" stroke="#5f3c20" stroke-width="4"/>
+    <path d="M512 575v104" stroke="#5f3c20" stroke-width="4"/>
+  </g>
+  <g fill="none" stroke="#20242a" stroke-linecap="round" stroke-width="5" opacity=".72">
+    <path d="M316 494c-7 26-24 40-50 43"/>
+    <path d="M342 513c-9 31-31 48-64 50"/>
+    <path d="M708 494c7 26 24 40 50 43"/>
+    <path d="M682 513c9 31 31 48 64 50"/>
+  </g>
+</svg>

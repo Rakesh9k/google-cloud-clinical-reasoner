@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Enso mascot meditating body</title>
+  <desc id="desc">meditating owl mascot with closed eyes and a warm inner glow body layer.</desc>
+  <defs>
+    <radialGradient id="bodyFill" cx="46%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#3f4349"/>
+      <stop offset="0.58" stop-color="#2f3338"/>
+      <stop offset="1" stop-color="#24282d"/>
+    </radialGradient>
+    <radialGradient id="bellyFill" cx="50%" cy="43%" r="70%">
+      <stop offset="0" stop-color="#fff8e7"/>
+      <stop offset="0.72" stop-color="#fbefd2"/>
+      <stop offset="1" stop-color="#f3ddb5"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#bodyFill)" d="M296 198c-28-50 1-72 45-45 44 27 79 16 171 16s127 11 171-16c44-27 73-5 45 45-22 40 10 82 10 151 0 42-9 70-7 102 5 75 57 152 44 256-11 89-76 143-172 143-43 0-71-12-91-12s-48 12-91 12c-96 0-161-54-172-143-13-104 39-181 44-256 2-32-7-60-7-102 0-69 32-111 10-151z"/>
+  <path fill="url(#bellyFill)" d="M512 432c104 0 188 66 199 169 14 129-72 213-199 213s-213-84-199-213c11-103 95-169 199-169z"/>
+  <g fill="none" stroke="#dec79e" stroke-linecap="round" stroke-width="4" opacity=".72">
+    <path d="M395 510c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M506 489c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M603 511c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M368 562c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M465 560c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M561 560c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M655 562c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M395 614c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M506 620c2 14 11 22 24 22s22-8 24-22"/>
+    <path d="M603 614c2 14 11 22 24 22s22-8 24-22"/>
+  </g>
+</svg>
